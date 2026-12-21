@@ -8,7 +8,7 @@
   <img alt="Firmware v0.10.9" src="https://img.shields.io/badge/firmware-v0.10.9-6f5cff">
   <img alt="Bridge v1.4.1" src="https://img.shields.io/badge/macOS%20Bridge-v1.4.1-35b8ff">
   <img alt="ESP32-S3" src="https://img.shields.io/badge/hardware-ESP32--S3-ef6c35">
-  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-55f36a">
+  <img alt="Licenses MIT and MITNC" src="https://img.shields.io/badge/license-MIT%20%2F%20MITNC-55f36a">
 </p>
 
 <p align="center">
@@ -264,7 +264,20 @@ tools/typeless_bridge/install_launch_agent.sh
 
 ## 开源许可
 
-本项目的原创代码和修改内容使用 [MIT License](LICENSE)。固件所包含的第三方组件继续遵循各自许可证。
+本仓库采用按文件区分的许可：
+
+- 下列由 liptoxli 原创的跨设备统计服务文件，在采用本说明的版本中使用 [MIT + NO CLAUDE（MITNC-1.0）](server/cloud-sync/LICENSE)：
+  - `server/cloud-sync/.env.example`
+  - `server/cloud-sync/README.md`
+  - `server/cloud-sync/lib/codex-shared-usage.ts`
+  - `server/cloud-sync/lib/http.ts`
+  - `server/cloud-sync/package.json`
+  - `server/cloud-sync/server.ts`
+  - `server/cloud-sync/tests/http.test.ts`
+  - `server/cloud-sync/tests/shared-usage.test.ts`
+- 其余文件延续各自现行许可。根目录 [MIT License](LICENSE) 继续保留；M5Stack 固件及其上游代码、贡献者代码、macOS Bridge、BlackHole 驱动及其他第三方组件的现有许可和版权声明均不变，见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+
+此前已按 MIT 发布的版本仍适用原许可。
 
 `M5 StopWatch Mic` 使用基于 BlackHole 的独立 Core Audio 驱动，该组件遵循 GPLv3；来源、固定提交和再分发要求见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
